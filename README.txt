@@ -1,4 +1,4 @@
-SITO BONUS - AMIGURUMI DA SOLA (Lucia Fioretti)
+SITO BONUS - AMIGURUMI DA SOLA (Atelier Anello Magico)
 
 Contenuto della cartella (tutto allo stesso livello, nessuna sottocartella):
 - index.html                  la pagina del bonus, con il calcolatore del prezzo (grafica, font e immagini sono già dentro il file)
